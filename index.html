@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaytoun Bistro | Modern Mediterranean Cuisine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Zaytoun<span>Bistro</span></a>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#about">Story</a>
+        <a href="#reserve" class="btn-nav">Reserve Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="tag">Authentic &amp; Contemporary</span>
+      <h1>Fresh Mediterranean Flavors, Crafted Daily.</h1>
+      <p>Experience wood-fired dishes, locally sourced olive oils, and an intimate dining atmosphere in the heart of the city.</p>
+      <div class="hero-btns">
+        <a href="#reserve" class="btn-primary">Book a Table</a>
+        <a href="#menu" class="btn-outline">Explore Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <div class="container">
+      <h2 class="section-title">Signature Menu</h2>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-top">
+            <h3>Wood-Fired Za'atar Flatbread</h3>
+            <span class="price">$12</span>
+          </div>
+          <p>Baked to order with wild thyme, roasted sesame, labneh, and cold-pressed olive oil.</p>
+        </div>
+        <div class="menu-card">
+          <div class="menu-top">
+            <h3>Chargrilled Sea Bass</h3>
+            <span class="price">$28</span>
+          </div>
+          <p>Served over saffron fennel puree with caper herb dressing and roasted cherry tomatoes.</p>
+        </div>
+        <div class="menu-card">
+          <div class="menu-top">
+            <h3>Slow-Roasted Lamb Shank</h3>
+            <span class="price">$32</span>
+          </div>
+          <p>Braised for 6 hours with pomegranate glaze, spiced freekeh, and toasted almonds.</p>
+        </div>
+        <div class="menu-card">
+          <div class="menu-top">
+            <h3>Pistachio Rose Baklava</h3>
+            <span class="price">$10</span>
+          </div>
+          <p>Crisp phyllo layers filled with roasted green pistachios and light orange blossom syrup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section alt">
+    <div class="container about-box">
+      <h2>Our Culinary Philosophy</h2>
+      <p>At Zaytoun Bistro, every dish celebrates the timeless harvest of the Mediterranean. We partner with local growers and artisan producers to bring seasonal simplicity to your table.</p>
+    </div>
+  </section>
+
+  <section id="reserve" class="section">
+    <div class="container">
+      <h2 class="section-title">Reserve a Table</h2>
+      <form class="reserve-form" onsubmit="event.preventDefault(); alert('Reservation request received! We look forward to hosting you.');">
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <input type="date" required />
+        <select required>
+          <option value="">Guests</option>
+          <option>2 Guests</option>
+          <option>4 Guests</option>
+          <option>6+ Guests</option>
+        </select>
+        <button type="submit" class="btn-primary">Confirm Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Zaytoun Bistro. Built by <a href="https://asemmail.github.io">Asem</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
